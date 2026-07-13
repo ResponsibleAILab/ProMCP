@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: nasa-mcp
+Version: 0.1.0
+Summary: NASA API integration with MCP (Model Context Protocol)
+License-Expression: MIT
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: httpx>=0.28.1
+Requires-Dist: mcp[cli]>=1.6.0
+Dynamic: license-file
+
+# NASA MCP
+
+Source: https://github.com/AnCode666/nasa-mcp
+Commit: `5993c3242e20b5172d80663567986d398a0c579f`
+Version: v0.1.0-6-g5993c32

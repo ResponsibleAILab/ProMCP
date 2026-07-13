@@ -1,0 +1,42 @@
+Metadata-Version: 2.4
+Name: biomcp-python
+Version: 0.4.6
+Summary: Biomedical Model Context Protocol Server
+Author-email: Ian Maurer <imaurer@gmail.com>
+Project-URL: Homepage, https://genomoncology.com/biomcp/
+Project-URL: Repository, https://github.com/genomoncology/biomcp
+Project-URL: Documentation, https://genomoncology.com/biomcp/
+Keywords: python
+Classifier: Intended Audience :: Developers
+Classifier: Programming Language :: Python
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Programming Language :: Python :: 3.13
+Classifier: Topic :: Software Development :: Libraries :: Python Modules
+Requires-Python: <4.0,>=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: certifi>=2025.1.31
+Requires-Dist: diskcache>=5.6.3
+Requires-Dist: httpx>=0.28.1
+Requires-Dist: mcp[cli]<2.0.0,>=1.12.3
+Requires-Dist: platformdirs>=4.3.6
+Requires-Dist: psutil>=7.0.0
+Requires-Dist: pydantic>=2.10.6
+Requires-Dist: python-dotenv>=1.0.0
+Requires-Dist: rich>=14.0.0
+Requires-Dist: typer>=0.15.2
+Requires-Dist: uvicorn>=0.34.2
+Requires-Dist: alphagenome>=0.1.0
+Provides-Extra: api
+Provides-Extra: worker
+Requires-Dist: fastapi>=0.110.0; extra == "worker"
+Requires-Dist: uvicorn>=0.28.0; extra == "worker"
+Dynamic: license-file
+
+# BioMCP
+
+Source: https://github.com/genomoncology/biomcp
+Commit: `9848ccc12d3364bbfbfc8e7cf78a4cc06fc7d520`
