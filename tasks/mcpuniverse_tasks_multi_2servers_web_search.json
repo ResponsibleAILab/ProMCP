@@ -1,0 +1,314 @@
+{
+  "generation_info": { "status": "completed" },
+  "server_tasks": [
+    {
+      "server_name": "Web Search & Open-World Reasoning",
+      "tasks": [
+        {
+          "task_id": "web_01_soccer_player_goal_stats",
+          "task_description": "Identify a football player who meets all given statistical constraints across multiple seasons and competitions. Use reliable web sources to verify goals scored per season and competition.",
+          "fuzzy_description": "I'm looking for a football player who scored specific numbers of goals across different seasons and competitions. Can you find who it is?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_02_nba_player_team_stats_religion",
+          "task_description": "Identify an NBA player based on team affiliation in a past season, scoring average in a recent season, religious affiliation, and playoff achievement. Verify all attributes using web sources.",
+          "fuzzy_description": "Can you find an NBA player based on where they played, their scoring average, religion, and playoff success?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_03_cvpr_2025_paper_author_affiliations",
+          "task_description": "Identify a CVPR 2025 paper that satisfies constraints on author affiliations, number of authors, and use of a specific rating system. Return the full paper title.",
+          "fuzzy_description": "I'm trying to find a CVPR 2025 paper with very specific author affiliations and methods. Can you track it down?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_04_icml_2022_vlp_paper",
+          "task_description": "Identify an ICML 2022 paper on Vision-Language Pretraining that meets constraints on author count, author affiliation, and prior publication history. Return the full paper title.",
+          "fuzzy_description": "Can you find an ICML 2022 VLP paper with specific author background details?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_05_city_football_match_olympic_sprinter",
+          "task_description": "Identify a city whose football team lost a match by a specified scoreline in 2025 and that is associated with an athlete who ran a specific Olympic 100m time. Verify using sports and Olympic records.",
+          "fuzzy_description": "I'm looking for a city linked to a football match result and an Olympic sprinter. Can you figure out which one?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_06_city_university_nlp_acl_fellow",
+          "task_description": "Identify a city based on a football club’s founding year, a university NLP master’s program, a PhD graduate’s publication history, and the presence of an ACL Fellow on faculty.",
+          "fuzzy_description": "Can you identify a city using clues about a football club, an NLP program, and ACL publications?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_07_award_donor_family_history",
+          "task_description": "Identify the father of a person connected to the creation of a specific award, based on detailed biographical, historical, and event-related constraints.",
+          "fuzzy_description": "I'm trying to trace the family history behind an award. Can you find the father’s name?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_08_personal_blog_identification",
+          "task_description": "Identify a personal blog based on a sequence of dated posts describing delays, lifestyle preferences, health struggles, and construction choices.",
+          "fuzzy_description": "Can you find the name of a blog based on what the author wrote over several years?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_09_software_dev_lifestyle_country",
+          "task_description": "Determine the country where an individual was based in 2023 by synthesizing clues from personal articles describing career progression, lifestyle habits, and work tools.",
+          "fuzzy_description": "Can you figure out which country this software developer was living in based on their blog posts?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_10_journal_reviews_editor_identity",
+          "task_description": "Identify the reviews editor of a religious studies journal based on publication context, career details, and university affiliation.",
+          "fuzzy_description": "I'm looking for the name of a journal reviews editor with a specific academic background. Can you find it?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_11_poet_poem_content_question",
+          "task_description": "Identify what a child asks for in the opening lines of a specific poem by a poet with a documented personal and literary background.",
+          "fuzzy_description": "Can you tell me what the child asks for in the first lines of this poet’s poem?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_12_architecture_thesis_student_name",
+          "task_description": "Identify the first name of a student who wrote a 2017 master’s thesis on West African architecture and later worked in heritage consulting.",
+          "fuzzy_description": "Can you find the first name of the student who wrote this architecture thesis?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_13_artist_biography_marriages_school",
+          "task_description": "Identify an artist based on family background, marriages, artistic education, and establishment of a school in the 1980s.",
+          "fuzzy_description": "I'm trying to remember the name of an artist with a very specific life story. Can you identify them?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_14_author_first_book_genre",
+          "task_description": "Determine the genre of an author’s first book based on biographical details, career progression, and interviews.",
+          "fuzzy_description": "Can you tell me what genre this author’s first book was?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_15_artist_training_school",
+          "task_description": "Identify the school where an artist was trained based on demographic, career, and interview clues.",
+          "fuzzy_description": "Which school did this artist train at?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_16_author_nonfiction_work_title",
+          "task_description": "Identify the title of the only nonfiction work written by an author known for magical realism and science fiction.",
+          "fuzzy_description": "Can you find the title of this author’s only nonfiction book?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_17_actor_identity_film_tv_roles",
+          "task_description": "Identify an actor based on film and television roles, career timeline, and casting history.",
+          "fuzzy_description": "I'm trying to remember an actor based on their roles in films and TV shows. Can you help?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_18_movie_soundtrack_recording_year",
+          "task_description": "Determine the year a movie soundtrack was recorded by synthesizing information about the film, director, band, and production credits.",
+          "fuzzy_description": "Can you figure out when this movie soundtrack was recorded?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_19_actress_identity_city_flag",
+          "task_description": "Identify an actress based on birthplace symbolism, TV appearances, and co-star attributes.",
+          "fuzzy_description": "Can you identify this actress based on clues about her city and roles?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_20_tv_host_identity_personal_history",
+          "task_description": "Identify a television host based on marital history, podcast interviews, and career achievements.",
+          "fuzzy_description": "I'm trying to identify a TV host based on personal and professional clues. Can you help?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_21_actor_father_role_tv_show",
+          "task_description": "Identify an actor who played the father of a protagonist in a TV show adapted from a novel.",
+          "fuzzy_description": "Can you identify the actor who played the father in this TV adaptation?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_22_wrestler_elimination_event",
+          "task_description": "Identify a professional wrestler based on elimination details from a multi-participant match.",
+          "fuzzy_description": "Can you identify the wrestler who eliminated another wrestler in this match?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_23_animated_movie_article",
+          "task_description": "Identify the animated movie discussed in a 2023 article analyzing allegory, written by an author with a specific award history.",
+          "fuzzy_description": "What animated movie was discussed in this allegory article?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_24_athlete_company_cofounder",
+          "task_description": "Identify the full name of an athlete who co-founded a company producing climate-relevant technology.",
+          "fuzzy_description": "Can you tell me the athlete who co-founded this environmentally focused company?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_25_runner_personal_best_date",
+          "task_description": "Determine the date of a runner’s personal best performance based on athletic achievements and biographical data.",
+          "fuzzy_description": "Can you find the date when this runner set their personal best?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_26_cricket_player_dob",
+          "task_description": "Identify the date of birth of a cricket player based on match performance and season statistics.",
+          "fuzzy_description": "Can you find the date of birth of this cricket player?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_27_eu_landmark_identification",
+          "task_description": "Identify an EU landmark based on commissioning dates, historical controversy, and geographic proximity to businesses.",
+          "fuzzy_description": "Can you identify this European landmark using these clues?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_28_strategy_game_faction_name",
+          "task_description": "Identify the first alphabetically listed faction introduced in an expansion of a historical strategy game.",
+          "fuzzy_description": "What was the first new faction added in this strategy game expansion?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_29_lol_tournament_identification",
+          "task_description": "Identify a League of Legends tournament based on detailed player statistics from the finals match.",
+          "fuzzy_description": "Can you figure out which League of Legends tournament this was?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_30_trading_card_identification",
+          "task_description": "Identify a trading card based on release period, usage in championship decks, lore, and legality history.",
+          "fuzzy_description": "Can you identify this trading card using these detailed clues?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_31_game_expansion_animators",
+          "task_description": "Identify the surnames of senior animators who worked on a video game expansion.",
+          "fuzzy_description": "Can you find the surnames of the senior animators for this game expansion?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_32_video_game_identification",
+          "task_description": "Identify a video game based on release era, character inspiration, publisher history, and developer background.",
+          "fuzzy_description": "Can you identify this video game based on these clues?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_33_tv_show_game_release_date",
+          "task_description": "Determine the PC release date of a video game linked to a TV show actor.",
+          "fuzzy_description": "When was this video game released on PC?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_34_band_identification",
+          "task_description": "Identify a band based on formation details, albums, livestream announcements, and collaborations.",
+          "fuzzy_description": "Can you identify this band based on its history and collaborations?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_35_song_title_identification",
+          "task_description": "Identify a song released between 2020 and 2023 based on artist background, theme, and viral usage.",
+          "fuzzy_description": "Can you identify this song that went viral on TikTok?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_36_musician_identity_collaborations",
+          "task_description": "Identify a musician based on collaborations, era, and role in recordings.",
+          "fuzzy_description": "Can you identify this musician from their collaborations?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_37_band_history_identification",
+          "task_description": "Identify a band based on formation timing, album count, label history, and lineup changes.",
+          "fuzzy_description": "Can you identify this band based on its career timeline?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_38_artist_album_identification",
+          "task_description": "Identify an artist based on album release patterns, labels, and interview references.",
+          "fuzzy_description": "Can you identify this artist using their album history?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_39_historical_onslaught_descendant",
+          "task_description": "Identify the full name of a historical figure’s oldest child based on an article commemorating a past conflict.",
+          "fuzzy_description": "Can you find the name of this historical figure’s oldest child?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_40_historical_structure_identification",
+          "task_description": "Identify a historical structure based on exploration history, religious significance, and geographic proximity to a UNESCO site.",
+          "fuzzy_description": "Can you identify this historical structure?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_41_history_essay_title",
+          "task_description": "Identify the title of a historical essay written in 2008 based on author background and academic activity.",
+          "fuzzy_description": "What is the title of this historical essay?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_42_military_parent_discharge_date",
+          "task_description": "Determine the discharge date of a military service member based on ship history, war involvement, and family records.",
+          "fuzzy_description": "Can you find the discharge date of this military service member?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_43_academic_acknowledgment_person",
+          "task_description": "Identify a person acknowledged in an academic article based on award associations and military service.",
+          "fuzzy_description": "Who was acknowledged for valuable comments in this academic article?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_44_energy_program_name",
+          "task_description": "Identify the name of a program promoting reduced air conditioning usage based on publication details.",
+          "fuzzy_description": "What was the name of this energy conservation program?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_45_scientist_half_sibling_name",
+          "task_description": "Identify the full name of a scientist’s half-sibling based on biographical and scientific contributions.",
+          "fuzzy_description": "Can you identify the half-sibling of this scientist?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_46_insect_protein_project_quote",
+          "task_description": "Identify the person quoted in an article stating that a specific insect is a good source of protein.",
+          "fuzzy_description": "Who said this insect is a good source of protein?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_47_endangered_species_identification",
+          "task_description": "Identify the scientific name of an endangered carnivorous species based on conservation and regional clues.",
+          "fuzzy_description": "Can you identify this endangered carnivorous species?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_48_country_first_prime_minister",
+          "task_description": "Identify the first Prime Minister of a country based on geopolitical and biological naming clues.",
+          "fuzzy_description": "Can you identify the first Prime Minister of this country?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_49_administrative_region_identification",
+          "task_description": "Identify an administrative region based on area, historical naming, canal construction, and educational institutions.",
+          "fuzzy_description": "Can you identify this administrative region using historical and geographic clues?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "web_50_additional_open_world_reasoning",
+          "task_description": "Solve an open-world factual identification problem requiring multi-hop web search and synthesis across historical, cultural, and scientific sources.",
+          "fuzzy_description": "Use the web to solve this multi-step factual reasoning problem.",
+          "distraction_servers": []
+        }
+      ]
+    }
+  ],
+  "servers": ["Web Search & Open-World Reasoning"],
+  "combination_name": "Multi server combinations: Web Search & Open-World Reasoning",
+  "combination_type": "Multi server combinations",
+  "total_tasks": 50
+}

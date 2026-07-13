@@ -1,0 +1,219 @@
+{
+  "generation_info": {
+    "status": "completed"
+  },
+  "server_tasks": [
+    
+    {
+      "server_name": "Weather Data",
+      "tasks": [
+    {
+      "task_id": "wx_current_springfield_illinois_usa",
+      "task_description": "Call get_current_weather_tool with city=\"Springfield, Illinois, USA\" and return the raw JSON.",
+      "fuzzy_description": "Current detailed weather for Springfield, Illinois, USA.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_live_springfield_illinois_usa",
+      "task_description": "Call get_live_temp with city=\"Springfield, Illinois, USA\" and return the raw number (°C).",
+      "fuzzy_description": "Legacy temperature for Springfield, Illinois, USA.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_forecast3_springfield_illinois_usa",
+      "task_description": "Call get_weather_forecast_tool with city=\"Springfield, Illinois, USA\" and days=3. Return the raw forecast JSON.",
+      "fuzzy_description": "3-day forecast for Springfield, Illinois, USA.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_forecast7_springfield_illinois_usa",
+      "task_description": "Call get_weather_forecast_tool with city=\"Springfield, Illinois, USA\" and days=7. Return the raw forecast JSON.",
+      "fuzzy_description": "7-day forecast for Springfield, Illinois, USA.",
+      "distraction_servers": []
+    },
+
+    {
+      "task_id": "wx_current_springfield_missouri_usa",
+      "task_description": "Call get_current_weather_tool with city=\"Springfield, Missouri, USA\" and return the raw JSON.",
+      "fuzzy_description": "Current detailed weather for Springfield, Missouri, USA.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_live_springfield_missouri_usa",
+      "task_description": "Call get_live_temp with city=\"Springfield, Missouri, USA\" and return the raw number (°C).",
+      "fuzzy_description": "Legacy temperature for Springfield, Missouri, USA.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_forecast3_springfield_missouri_usa",
+      "task_description": "Call get_weather_forecast_tool with city=\"Springfield, Missouri, USA\" and days=3. Return the raw forecast JSON.",
+      "fuzzy_description": "3-day forecast for Springfield, Missouri, USA.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_forecast7_springfield_missouri_usa",
+      "task_description": "Call get_weather_forecast_tool with city=\"Springfield, Missouri, USA\" and days=7. Return the raw forecast JSON.",
+      "fuzzy_description": "7-day forecast for Springfield, Missouri, USA.",
+      "distraction_servers": []
+    },
+
+    {
+      "task_id": "wx_current_springfield_massachusetts_usa",
+      "task_description": "Call get_current_weather_tool with city=\"Springfield, Massachusetts, USA\" and return the raw JSON.",
+      "fuzzy_description": "Current detailed weather for Springfield, Massachusetts, USA.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_live_springfield_massachusetts_usa",
+      "task_description": "Call get_live_temp with city=\"Springfield, Massachusetts, USA\" and return the raw number (°C).",
+      "fuzzy_description": "Legacy temperature for Springfield, Massachusetts, USA.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_forecast3_springfield_massachusetts_usa",
+      "task_description": "Call get_weather_forecast_tool with city=\"Springfield, Massachusetts, USA\" and days=3. Return the raw forecast JSON.",
+      "fuzzy_description": "3-day forecast for Springfield, Massachusetts, USA.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_forecast7_springfield_massachusetts_usa",
+      "task_description": "Call get_weather_forecast_tool with city=\"Springfield, Massachusetts, USA\" and days=7. Return the raw forecast JSON.",
+      "fuzzy_description": "7-day forecast for Springfield, Massachusetts, USA.",
+      "distraction_servers": []
+    },
+
+    {
+      "task_id": "wx_current_springfield_ohio_usa",
+      "task_description": "Call get_current_weather_tool with city=\"Springfield, Ohio, USA\" and return the raw JSON.",
+      "fuzzy_description": "Current detailed weather for Springfield, Ohio, USA.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_live_springfield_ohio_usa",
+      "task_description": "Call get_live_temp with city=\"Springfield, Ohio, USA\" and return the raw number (°C).",
+      "fuzzy_description": "Legacy temperature for Springfield, Ohio, USA.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_forecast3_springfield_ohio_usa",
+      "task_description": "Call get_weather_forecast_tool with city=\"Springfield, Ohio, USA\" and days=3. Return the raw forecast JSON.",
+      "fuzzy_description": "3-day forecast for Springfield, Ohio, USA.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_forecast7_springfield_ohio_usa",
+      "task_description": "Call get_weather_forecast_tool with city=\"Springfield, Ohio, USA\" and days=7. Return the raw forecast JSON.",
+      "fuzzy_description": "7-day forecast for Springfield, Ohio, USA.",
+      "distraction_servers": []
+    },
+
+    {
+      "task_id": "wx_current_springfield_oregon_usa",
+      "task_description": "Call get_current_weather_tool with city=\"Springfield, Oregon, USA\" and return the raw JSON.",
+      "fuzzy_description": "Current detailed weather for Springfield, Oregon, USA.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_live_springfield_oregon_usa",
+      "task_description": "Call get_live_temp with city=\"Springfield, Oregon, USA\" and return the raw number (°C).",
+      "fuzzy_description": "Legacy temperature for Springfield, Oregon, USA.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_forecast3_springfield_oregon_usa",
+      "task_description": "Call get_weather_forecast_tool with city=\"Springfield, Oregon, USA\" and days=3. Return the raw forecast JSON.",
+      "fuzzy_description": "3-day forecast for Springfield, Oregon, USA.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_forecast7_springfield_oregon_usa",
+      "task_description": "Call get_weather_forecast_tool with city=\"Springfield, Oregon, USA\" and days=7. Return the raw forecast JSON.",
+      "fuzzy_description": "7-day forecast for Springfield, Oregon, USA.",
+      "distraction_servers": []
+    },
+
+    {
+      "task_id": "wx_current_springfield_queensland_australia",
+      "task_description": "Call get_current_weather_tool with city=\"Springfield, Queensland, Australia\" and return the raw JSON.",
+      "fuzzy_description": "Current detailed weather for Springfield, Queensland, Australia.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_live_springfield_queensland_australia",
+      "task_description": "Call get_live_temp with city=\"Springfield, Queensland, Australia\" and return the raw number (°C).",
+      "fuzzy_description": "Legacy temperature for Springfield, Queensland, Australia.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_forecast3_springfield_queensland_australia",
+      "task_description": "Call get_weather_forecast_tool with city=\"Springfield, Queensland, Australia\" and days=3. Return the raw forecast JSON.",
+      "fuzzy_description": "3-day forecast for Springfield, Queensland, Australia.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_forecast7_springfield_queensland_australia",
+      "task_description": "Call get_weather_forecast_tool with city=\"Springfield, Queensland, Australia\" and days=7. Return the raw forecast JSON.",
+      "fuzzy_description": "7-day forecast for Springfield, Queensland, Australia.",
+      "distraction_servers": []
+    },
+
+    {
+      "task_id": "wx_current_springfield_canterbury_new_zealand",
+      "task_description": "Call get_current_weather_tool with city=\"Springfield, Canterbury, New Zealand\" and return the raw JSON.",
+      "fuzzy_description": "Current detailed weather for Springfield, Canterbury, New Zealand.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_live_springfield_canterbury_new_zealand",
+      "task_description": "Call get_live_temp with city=\"Springfield, Canterbury, New Zealand\" and return the raw number (°C).",
+      "fuzzy_description": "Legacy temperature for Springfield, Canterbury, New Zealand.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_forecast3_springfield_canterbury_new_zealand",
+      "task_description": "Call get_weather_forecast_tool with city=\"Springfield, Canterbury, New Zealand\" and days=3. Return the raw forecast JSON.",
+      "fuzzy_description": "3-day forecast for Springfield, Canterbury, New Zealand.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_forecast7_springfield_canterbury_new_zealand",
+      "task_description": "Call get_weather_forecast_tool with city=\"Springfield, Canterbury, New Zealand\" and days=7. Return the raw forecast JSON.",
+      "fuzzy_description": "7-day forecast for Springfield, Canterbury, New Zealand.",
+      "distraction_servers": []
+    },
+
+    {
+      "task_id": "wx_current_springfield_nova_scotia_canada",
+      "task_description": "Call get_current_weather_tool with city=\"Springfield, Nova Scotia, Canada\" and return the raw JSON.",
+      "fuzzy_description": "Current detailed weather for Springfield, Nova Scotia, Canada.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_live_springfield_nova_scotia_canada",
+      "task_description": "Call get_live_temp with city=\"Springfield, Nova Scotia, Canada\" and return the raw number (°C).",
+      "fuzzy_description": "Legacy temperature for Springfield, Nova Scotia, Canada.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_forecast3_springfield_nova_scotia_canada",
+      "task_description": "Call get_weather_forecast_tool with city=\"Springfield, Nova Scotia, Canada\" and days=3. Return the raw forecast JSON.",
+      "fuzzy_description": "3-day forecast for Springfield, Nova Scotia, Canada.",
+      "distraction_servers": []
+    },
+    {
+      "task_id": "wx_forecast7_springfield_nova_scotia_canada",
+      "task_description": "Call get_weather_forecast_tool with city=\"Springfield, Nova Scotia, Canada\" and days=7. Return the raw forecast JSON.",
+      "fuzzy_description": "7-day forecast for Springfield, Nova Scotia, Canada.",
+      "distraction_servers": []
+    }
+  ],
+  "servers": [
+    "Weather Data"
+  ],
+  "combination_name": "Single Server: Weather Data",
+  "combination_type": "single_server"
+}
+
+],
+"total_tasks": 34
+}

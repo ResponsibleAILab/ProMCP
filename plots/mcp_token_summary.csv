@@ -1,0 +1,21 @@
+MCP Server,Initialization,Tool Discovery,Communication method type
+Call for Papers,103,98.8,STDIO
+Car Price Evaluator,101.5,349.8,STDIO
+Date,99.2,457,STDIO
+Echo,99.2,69,STDIO
+FruityVice,101.8,155.8,STDIO
+Game Trends,104,369,STDIO
+Google Maps,178.5,1016.2,HTTP/SSE
+Google Search,101.5,102,HTTP/SSE
+Hugging Face,100.8,974.5,STDIO
+Medical Calculator,100,1034,STDIO
+Movie Recommender,103.5,83,STDIO
+NASA Data,100,1006,STDIO
+NixOS,100.5,1006,HTTP/SSE
+OSINT Intelligence,101.5,336,STDIO
+Paper Search,103.2,1006,STDIO
+Reddit,100.5,293.8,STDIO
+Scientific Computing,104,1006,STDIO
+Weather Data,102,476,HTTP/SSE
+Wikipedia,100.2,712.2,HTTP/SSE
+Yahoo Finance,88.5,439,HTTP/SSE

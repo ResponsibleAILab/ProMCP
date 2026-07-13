@@ -1,0 +1,254 @@
+{
+  "generation_info": { "status": "completed" },
+  "server_tasks": [
+    {
+      "server_name": "Financial Analysis & Market Data",
+      "tasks": [
+        {
+          "task_id": "finance_buy_hold_01_msft_2023_2025",
+          "task_description": "Calculate the final value and total percentage return for a buy-and-hold investment of $25,000 in Microsoft (MSFT) purchased on 2023-01-09 and held until market close on 2025-01-08. Use historical closing prices for both dates. Return final value and total return percentage.",
+          "fuzzy_description": "Could you calculate the final value and total percentage return if I invested $25,000 in MSFT on Jan 9, 2023 and held until market close on Jan 8, 2025?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_buy_hold_02_googl_2025_feb_may",
+          "task_description": "Calculate the final value and total percentage return for a buy-and-hold investment of $15,000 in Alphabet Inc. (GOOGL) purchased on 2025-02-04 and held until market close on 2025-05-05. Use historical closing prices for both dates. Return final value and total return percentage.",
+          "fuzzy_description": "Figure out my final value and total percentage return if I invested $15,000 in GOOGL on Feb 4, 2025 and held until market close on May 5, 2025.",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_portfolio_equal_03_amd_intc_1y",
+          "task_description": "Given an initial investment of $40,000 on 2024-03-15 allocated equally between AMD and INTC ($20,000 each), compute the combined portfolio value and overall percentage return as of market close on 2025-03-14 using historical closing prices.",
+          "fuzzy_description": "I invested $40,000 on March 15, 2024 split equally between AMD and INTC. What’s the total value and percent return by market close on March 14, 2025?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_portfolio_equal_04_amd_intc_nvda_1y",
+          "task_description": "Given an initial investment of $60,000 on 2024-03-15 split equally across AMD, INTC, and NVDA ($20,000 each), compute the total portfolio value and overall percentage return as of market close on 2025-03-14 using historical closing prices.",
+          "fuzzy_description": "If I put $60,000 into AMD/INTC/NVDA on March 15, 2024 ($20k each), what’s the total value and percentage gain/loss by market close on March 14, 2025?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_portfolio_equal_05_5bluechips_2025_feb_may",
+          "task_description": "Compute final portfolio value and total percentage return for a $15,000 portfolio equally allocated across AAPL, MSFT, AMZN, TSLA, and NVDA. Start date 2025-02-04, end date market close 2025-05-05. Use historical closing prices; assume equal dollar allocation at start. Return final value and total return percentage.",
+          "fuzzy_description": "Calculate my final value and total return if I invested $15,000 equally in AAPL, MSFT, AMZN, TSLA, and NVDA from Feb 4, 2025 to market close May 5, 2025.",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_statements_06_gross_margin_pfe_jnj",
+          "task_description": "Retrieve the most recent annual income statements for Pfizer (PFE) and Johnson & Johnson (JNJ). Compute Gross Profit Margin for each as Gross Profit / Total Revenue for that fiscal year. Report both percentages and indicate which company has the higher margin.",
+          "fuzzy_description": "Get the latest annual income statements for PFE and JNJ and compare their gross profit margins (Gross Profit / Total Revenue). Which is higher?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_statements_07_net_margin_googl_msft_aapl",
+          "task_description": "Retrieve the most recent annual income statements for GOOGL, MSFT, and AAPL. Compute Net Profit Margin as Net Income Common Stockholders / Total Revenue for each. Report all three percentages and identify the highest.",
+          "fuzzy_description": "Please pull the most recent annual income statements for GOOGL, MSFT, and AAPL and compute net profit margin (Net Income Common Stockholders / Total Revenue). Which is highest?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_statements_08_rd_pct_intc_amd",
+          "task_description": "Retrieve the latest annual income statements for INTC and AMD. Compute R&D as a percentage of Total Revenue (Research and Development / Total Revenue). Report both percentages and determine which company has higher R&D intensity.",
+          "fuzzy_description": "Get the latest annual statements for INTC and AMD and calculate R&D as a % of revenue. Which invests more of revenue into R&D?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_statements_09_aapl_revenue_rd_opinc_netmargin",
+          "task_description": "Retrieve Apple (AAPL) most recent annual income statement. Extract Total Revenue, Research and Development, and Operating Income. Also compute Net Profit Margin as Net Income Common Stockholders / Total Revenue. Report all extracted figures and the net margin percentage.",
+          "fuzzy_description": "Pull Apple’s latest annual income statement and show Total Revenue, R&D expense, Operating Income, and net profit margin (Net Income Common Stockholders / Total Revenue).",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_statements_10_msft_net_income_annual_vs_quarter",
+          "task_description": "Retrieve Microsoft's (MSFT) Net Income Common Stockholders from the most recent annual income statement and from the latest quarterly income statement. Report both figures and compute how much higher the annual net income is than the quarterly net income (absolute difference and/or multiple).",
+          "fuzzy_description": "Get MSFT net income (common stockholders) from the latest annual and latest quarterly income statements and compare how much higher annual is than quarterly.",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_institutions_11_aapl_increase_gt_002_sum_value",
+          "task_description": "Retrieve the latest institutional holders for AAPL. Filter institutions where pctChange > 0.02 (greater than +2 percentage points). Compute the total market value of shares held by the filtered institutions by summing the 'Value' field (or equivalent market value field). Return the filtered institution list and the total value.",
+          "fuzzy_description": "Fetch AAPL institutional holders and find those who increased their positions by more than 0.02. Then calculate the total market value held by those institutions.",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_institutions_12_blackrock_pctchange_msft_aapl_googl",
+          "task_description": "Retrieve latest institutional holdings for MSFT, AAPL, and GOOGL. Extract Blackrock Inc.'s pctChange for each ticker. Identify which ticker has the largest positive pctChange and report the ticker and pctChange values.",
+          "fuzzy_description": "Show Blackrock’s pctChange in MSFT, AAPL, and GOOGL and tell me which one increased the most (ticker + pctChange).",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_institutions_13_common_holders_3stocks_over_5pct",
+          "task_description": "Using the latest institutional holdings for MSFT, AAPL, and AMZN, identify institutions that appear in all three holdings lists AND have pctHeld > 0.05 for each company. Return only the Holder names meeting both conditions.",
+          "fuzzy_description": "Find institutions that show up as holders for MSFT, AAPL, and AMZN and hold more than 5% in each. Return just the Holder names.",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_institutions_14_blackrock_vanguard_biggest_bump_3stocks",
+          "task_description": "Retrieve latest institutional holdings for MSFT, AAPL, and GOOGL. For each of Blackrock Inc. and Vanguard Group, extract pctChange across all three tickers and identify which ticker has the biggest positive pctChange for that institution. Return results for both institutions.",
+          "fuzzy_description": "For MSFT, AAPL, and GOOGL, find the biggest positive pctChange for Blackrock and for Vanguard. Which company had the biggest bump for each?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_institutions_15_common_holders_4stocks_over_5pct",
+          "task_description": "Using the latest institutional holdings for MSFT, AAPL, AMZN, and GOOGL, identify institutions that appear in all four holdings lists AND have pctHeld > 0.05 for each company. Return only the Holder names meeting both conditions.",
+          "fuzzy_description": "Find institutions that hold >5% in MSFT, AAPL, AMZN, and GOOGL and appear in all four holdings reports. Return the Holder names.",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_event_study_16_aapl_vanguard_date_reported_7d_30d",
+          "task_description": "Find the most recent 'Date Reported' for Vanguard Group Inc in AAPL institutional holdings. Then fetch AAPL historical prices and compute percent price change over the next 7 calendar days and next 30 calendar days after that reporting date (using closest trading closes as needed). Return Date Reported, 7-day % change, and 30-day % change.",
+          "fuzzy_description": "Get Vanguard’s most recent Date Reported for AAPL, then calculate AAPL’s % price change 7 days and 30 days after that date.",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_reconcile_17_cat_state_street_value_vs_price",
+          "task_description": "Retrieve CAT institutional holdings for State Street Corporation (latest report). Extract Shares, Value, and Date Reported. Convert Date Reported timestamp to calendar date, get CAT closing price on that trading day, compute calculated market value = Shares * Close, and report Date Reported, reported Value, calculated value, and absolute difference.",
+          "fuzzy_description": "For CAT, pull State Street’s latest holdings (Shares, Value, Date Reported), convert date, get CAT close that day, compute Shares*Close, and compare to reported Value (absolute difference).",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_reconcile_18_ko_berkshire_value_vs_price",
+          "task_description": "Retrieve KO institutional holdings for Berkshire Hathaway, Inc (latest report). Extract Shares, Value, and Date Reported. Convert Date Reported timestamp to calendar date, get KO closing price on that trading day, compute calculated market value = Shares * Close, and report Date Reported, reported Value, calculated value, and absolute difference.",
+          "fuzzy_description": "For KO, pull Berkshire’s latest institutional report (Shares, Value, Date Reported), convert date, get KO close that day, compute Shares*Close, and compare vs reported Value.",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_reconcile_19_jnj_blackrock_value_vs_price",
+          "task_description": "Retrieve JNJ institutional holdings for Blackrock Inc. (latest report). Extract Shares, Value, and Date Reported. Convert Date Reported timestamp to calendar date, get JNJ closing price on that trading day, compute calculated market value = Shares * Close, and report Date Reported, reported Value, calculated value, and absolute difference.",
+          "fuzzy_description": "For JNJ, get Blackrock’s latest holdings (Shares, Value, Date Reported), convert date, get JNJ close, compute Shares*Close and compare to reported Value.",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "finance_event_study_20_meta_vanguard_date_reported_7d_30d",
+          "task_description": "Find the most recent 'Date Reported' for Vanguard Group Inc in META institutional holdings. Then fetch META historical prices and compute percent price change over the next 7 calendar days and next 30 calendar days after that reporting date (using closest trading closes as needed). Return Date Reported, 7-day % change, and 30-day % change.",
+          "fuzzy_description": "Get Vanguard’s most recent Date Reported for META, then calculate META’s % change 7 days and 30 days after that date.",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "tech_signal_21_crm_sma10_50_2024_07_26",
+          "task_description": "Using Salesforce (CRM) daily closing prices, compute 10-day and 50-day simple moving averages and determine whether 2024-07-26 generates a buy, sell, or hold signal under a moving-average crossover strategy (define buy when SMA10 crosses above SMA50, sell when SMA10 crosses below SMA50, otherwise hold).",
+          "fuzzy_description": "For CRM, using a 10/50 SMA crossover, was 2024-07-26 a buy, sell, or hold?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "tech_signal_22_msft_bollinger_20_2_2024_12_04",
+          "task_description": "Using Microsoft (MSFT) daily closing prices, compute Bollinger Bands (20-day SMA, 2 standard deviations). Determine whether 2024-12-04 is a buy (close < lower band), sell (close > upper band), or hold (otherwise).",
+          "fuzzy_description": "For MSFT Bollinger Bands (20-day, 2 std), was 2024-12-04 a buy, sell, or hold?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "tech_signal_23_aapl_combined_bollinger_ma_2025_01_10",
+          "task_description": "For Apple (AAPL) on 2025-01-10 using daily closes, compute (a) Bollinger Bands (20-day SMA, 2 std) mean reversion signal and (b) SMA crossover signal (10-day vs 50-day). Combine signals using the rule: buy if both buy OR one buy and one hold; sell if both sell OR one sell and one hold; otherwise hold. Return the final combined signal.",
+          "fuzzy_description": "For AAPL on 2025-01-10, combine Bollinger Bands (20,2) and 10/50 SMA crossover with the rule (buy if buy+buy or buy+hold; sell if sell+sell or sell+hold; else hold). What’s the signal?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "tech_signal_24_crm_combined_bollinger_roc_2020_12_02",
+          "task_description": "For Salesforce (CRM) on 2020-12-02 using daily closes, compute (a) Bollinger Bands (20-day SMA, 2 std) signal and (b) ROC reversal signal (12-day ROC; overbought if ROC > +20%, oversold if ROC < -20%). Combine using: buy if both buy OR buy+hold; sell if both sell OR sell+hold; else hold. Return final combined signal.",
+          "fuzzy_description": "For CRM on 2020-12-02, combine Bollinger Bands (20,2) and 12-day ROC reversal (+20/-20) using the given combined rule. What signal do we get?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "tech_signal_25_crm_roc_reversal_2024_05_30",
+          "task_description": "Using Salesforce (CRM) daily closing prices, compute 12-day Rate of Change (ROC). With thresholds +20% (overbought) and -20% (oversold), determine whether 2024-05-30 is a buy (oversold), sell (overbought), or hold (otherwise).",
+          "fuzzy_description": "For CRM using a 12-day ROC reversal strategy with +20/-20 thresholds, was 2024-05-30 buy/sell/hold?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "tech_optimal_26_crm_sma10_50_best_of_2021_02_03_06",
+          "task_description": "For CRM using a 10/50 SMA crossover strategy, evaluate candidate buy dates {2021-02-03, 2021-02-04, 2021-02-05, 2021-02-06}. Choose the best buy day among the options (based on buy signal occurrence and/or next-day performance). Then compute the profit and percentage return if buying at the close of the chosen date and selling at the close of the next calendar day (use next trading day close if needed) with an initial capital of $5,000.",
+          "fuzzy_description": "For CRM 10/50 SMA crossover, which is the best buy day among Feb 3–6, 2021 if I buy at close and sell the next day close? With $5,000, how much could I earn?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "tech_optimal_27_nvda_bollinger_best_of_2022_04_12_15_sell_plus3",
+          "task_description": "For NVDA using Bollinger Bands (20-day SMA, 2 std) mean reversion, evaluate candidate buy dates {2022-04-12, 2022-04-13, 2022-04-14, 2022-04-15}. Choose the optimal entry date. Then compute profit and percentage return for a trade that buys at the close on the chosen date and sells at the close three calendar days later (use the appropriate next trading day close if needed) with initial capital $15,000.",
+          "fuzzy_description": "For NVDA Bollinger Bands (20,2), which is the best buy date among Apr 12–15, 2022 if I buy at close and sell three days later close? With $15k, what profit could I make?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "tech_optimal_28_aapl_combined_bollinger_ma_best_of_2022_04_24_27",
+          "task_description": "For AAPL, compute combined signal from Bollinger Bands (20-day SMA, 2 std) and SMA crossover (10/50) under the rule: buy if buy+buy or buy+hold; sell if sell+sell or sell+hold; else hold. Evaluate candidate entry dates {2022-04-24, 2022-04-25, 2022-04-26, 2022-04-27} and determine the optimal buy date. Then compute profit and percentage return for a short trade that buys at close on the chosen date and sells at close on the next trading day with initial capital $20,000.",
+          "fuzzy_description": "For AAPL, combining Bollinger (20,2) and 10/50 SMA crossover with the given rule, which is the best buy date among Apr 24–27, 2022 for a buy-close / sell-next-close trade with $20k? What profit could I make?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "tech_optimal_29_crm_roc_best_of_2024_05_28_31_nextday",
+          "task_description": "For CRM using a 12-day ROC reversal strategy (+20% overbought, -20% oversold), evaluate candidate entry dates {2024-05-28, 2024-05-29, 2024-05-30, 2024-05-31}. Select the optimal entry date under the strategy. Then compute profit and percentage return for buying at close on the chosen date and selling at close the next trading day with initial capital $6,000.",
+          "fuzzy_description": "Using CRM ROC reversal (12-day, +20/-20), which is the best entry date among May 28–31, 2024 if I buy at close and sell next day close with $6,000? What return might I get?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "tech_optimal_30_crm_combined_bollinger_roc_best_of_2020_12_01_07",
+          "task_description": "For CRM, compute combined signal from Bollinger Bands (20-day SMA, 2 std) and ROC reversal (12-day, +20/-20) using the rule: buy if buy+buy or buy+hold; sell if sell+sell or sell+hold; else hold. Evaluate candidate entry dates {2020-12-01, 2020-12-03, 2020-12-05, 2020-12-07}. Choose the best entry date and compute profit and percentage return for buying at close and selling at close the next trading day with initial capital $6,000.",
+          "fuzzy_description": "For CRM, combine Bollinger (20,2) + ROC reversal (12, +20/-20). Which entry date among Dec 1, 3, 5, 7 (2020) is best for a buy-close / sell-next-close trade with $6,000, and what return could it generate?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "fundamental_screen_31_one_stock_4q_rising_net_income",
+          "task_description": "Screen for a stock ticker such that its last four reported quarters show strictly increasing net income (four consecutive quarters of rising net income). Return one qualifying ticker and the supporting quarterly net income values used for validation.",
+          "fuzzy_description": "Help me find a stock whose last four quarters show a consistent uptrend in net income. What ticker fits that pattern?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "fundamental_screen_32_two_stocks_3q_rising_net_income",
+          "task_description": "Identify two stock tickers whose last three reported quarters show strictly increasing net income (three consecutive quarters of rising net income). Return two tickers and the supporting quarterly net income values for each.",
+          "fuzzy_description": "For my assignment, can you find two stocks where net income has risen for the last 3 quarters in a row?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "fundamental_screen_33_three_stocks_2q_rising_net_income",
+          "task_description": "Identify three stock tickers whose last two reported quarters show strictly increasing net income (two consecutive quarters of rising net income). Return three tickers and the supporting quarterly net income values for each.",
+          "fuzzy_description": "I’m a beginner—can you find three tickers where net income went up for two quarters in a row?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "dividend_screen_34_three_companies_5y_dividends",
+          "task_description": "Identify three company tickers that have paid dividends consistently for at least five consecutive years (no missing annual dividend payments over the window). Return three tickers and the evidence window used.",
+          "fuzzy_description": "Can you find 3 companies that have been giving dividends for 5 years in a row?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "dividend_screen_35_three_companies_10y_dividends",
+          "task_description": "Identify three company tickers that have paid dividends consistently for at least ten consecutive years (no missing annual dividend payments over the window). Return three tickers and the evidence window used.",
+          "fuzzy_description": "Can you identify 3 solid companies that have been paying dividends consistently for at least 10 years?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "options_36_tsla_nearest_exp_otm_call_highest_iv",
+          "task_description": "Using the nearest expiration date in TSLA options data, identify the out-of-the-money (OTM) call option with the highest implied volatility. Return contract identifier (or strike/expiry), strike price, expiration date, last price (if available), and implied volatility.",
+          "fuzzy_description": "Find the out-of-the-money call option with the highest implied volatility for TSLA using the nearest expiration date.",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "options_37_crm_nearest_exp_otm_call_highest_iv",
+          "task_description": "Using the nearest expiration date in CRM options data, identify the out-of-the-money (OTM) call option with the highest implied volatility. Return contract identifier (or strike/expiry), strike price, expiration date, last price (if available), and implied volatility.",
+          "fuzzy_description": "Show me the out-of-the-money call with the highest implied volatility for CRM using the nearest expiration date.",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "tech_signal_38_xom_price_breakout_2023_12_01",
+          "task_description": "Evaluate a Price Breakout strategy for XOM on 2023-12-01 using daily closing prices: compute the highest closing price over the prior 20 trading days; signal BUY if today's price exceeds that 20-day high; signal SELL if today's price is at least 3% below the recent high (as defined by the strategy); otherwise HOLD. Return buy/sell/hold for the date with the computed reference values.",
+          "fuzzy_description": "For XOM, using a 20-day highest-close breakout and selling if price drops 3% below the recent high, was Dec 1, 2023 a buy, sell, or hold?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "tech_signal_39_lulu_ma_distance_reversion_2022_12_09",
+          "task_description": "Evaluate a Moving Average Distance Reversion strategy for LULU on 2022-12-09 using daily closes: compute the 20-day simple moving average; if price is more than 5% below the 20-day SMA => BUY; more than 5% above => SELL; otherwise HOLD. Return the signal and the computed SMA and deviation.",
+          "fuzzy_description": "For LULU, using the rule (buy if >5% below 20-day SMA, sell if >5% above), what signal happened on 2022-12-09?",
+          "distraction_servers": []
+        },
+        {
+          "task_id": "tech_signal_40_jpm_combined_ma_distance_and_bollinger_2023_01_04",
+          "task_description": "For JPM on 2023-01-04, compute two signals using daily closes: (1) Moving Average Distance Reversion with 20-day SMA and ±5% thresholds (buy if >5% below SMA, sell if >5% above, else hold); (2) Bollinger Bands mean reversion with 20-day SMA and 2 standard deviations (buy if close < lower band, sell if close > upper band, else hold). Combine using: buy if both buy OR buy+hold; sell if both sell OR sell+hold; else hold. Return final combined signal plus the two underlying signals.",
+          "fuzzy_description": "For JPM on 2023-01-04, combine MA distance reversion (20-day, ±5%) with Bollinger Bands (20-day, 2 std) using the buy/sell/hold combination rule. What’s the final signal?",
+          "distraction_servers": []
+        }
+      ]
+    }
+  ],
+  "servers": ["Financial Analysis & Market Data"],
+  "combination_name": "two_server_combinations: Financial Analysis & Market Data (40 Finance Tasks)",
+  "combination_type": "two_server_combinations",
+  "total_tasks": 40
+}
