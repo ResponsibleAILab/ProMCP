@@ -1,0 +1,5 @@
+# Dependencies needed to import the executor for the offline regression tests.
+aiohttp==3.14.3
+json-repair==0.63.4
+mcp==2.2.0
+PyYAML==6.0.3

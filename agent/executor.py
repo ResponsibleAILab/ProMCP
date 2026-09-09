@@ -87,7 +87,7 @@ class TaskExecutor:
         Returns:
             Dictionary containing:
                 - solution: Final synthesized solution
-                - total_rounds: Number of execution rounds
+                - total_rounds: Number of rounds that executed planned tools
                 - execution_results: List of all tool execution results
                 - planning_json_compliance: Ratio of valid to total planned tools
                 - accumulated_information: All gathered information
@@ -131,6 +131,7 @@ class TaskExecutor:
         }
         
         max_rounds = config_loader.get_max_execution_rounds()
+        completed_rounds = 0
         for round_num in range(1, max_rounds + 1):
             logger.info(f"--- Starting Round {round_num}/{max_rounds} ---")
 
@@ -146,7 +147,7 @@ class TaskExecutor:
             logger.info(f"Decision: {'CONTINUE' if should_continue else 'STOP'}. Reasoning: {reasoning}")
 
             if not should_continue:
-                logger.info(f"Stopping execution after {round_num-1} rounds.")
+                logger.info(f"Stopping execution after {completed_rounds} rounds.")
                 break
 
             if not round_executions:
@@ -155,6 +156,7 @@ class TaskExecutor:
 
             round_results = await self._execute_planned_tools(round_executions, round_num)
             await self._update_state(round_results, round_num)
+            completed_rounds += 1
 
         final_solution = await self._synthesize_final_solution(task, len(self.execution_results))
         logger.info("Multi-server execution finished.")
@@ -166,7 +168,7 @@ class TaskExecutor:
         
         return {
             "solution": final_solution,
-            "total_rounds": round_num - 1,
+            "total_rounds": completed_rounds,
             "execution_results": self.execution_results,
             "planning_json_compliance": planning_json_compliance,
             "accumulated_information": self.accumulated_information,
